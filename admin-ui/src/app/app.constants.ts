@@ -595,11 +595,11 @@ export const CARD_SENT_SUCCESS = 'Card details sent';
 
 export const ERROR_PLACE_OF_ENROLLEMENT = 'REQUEST_PLACE_OF_ENROLLMENT_CODE_NOT_FOUND';
 export const ERROR_REQUEST_ENROLLEMENT = 'Request place of enrollment code not found';
-export const ERROR_PLACE_OF_ENROLLEMENT_MESSAGE = 'Place of Enrollment Code not found';
+export const ERROR_PLACE_OF_ENROLLEMENT_MESSAGE = 'Place of Enrollment details not found';
 
 export const ERROR_PLACE_OF_RESIDENCE = 'REQUEST_PLACE_OF_RESIDENCE_CODE_NOT_FOUND';
 export const ERROR_REQUEST_ADDRESS = 'Request address code not found';
-export const ERROR_PLACE_OF_RESIDENCE_MESSAGE = 'Place of Residence Code not found';
+export const ERROR_PLACE_OF_RESIDENCE_MESSAGE = 'Place of Residence details not found';
 
 export const ERROR_TRANSACTION_ID_ALREADY_EXIST = 'TRANSACTIONID_ALREADY_EXIST';
 export const ERROR_TRANSACTION_ID_ALREADY_EXIST_MESSAGE = 'Application already exists in Perso';
